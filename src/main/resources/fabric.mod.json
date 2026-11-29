@@ -30,7 +30,7 @@
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
-    "cobblemon": ">=1.7.3",
+    "cobblemon": ">=1.8.4",
     "minecraft": "${minecraft_version}"
   }
 }

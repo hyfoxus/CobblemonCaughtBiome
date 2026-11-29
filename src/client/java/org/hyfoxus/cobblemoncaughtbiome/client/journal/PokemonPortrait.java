@@ -2,6 +2,7 @@ package org.hyfoxus.cobblemoncaughtbiome.client.journal;
 
 import com.cobblemon.mod.common.api.pokemon.PokemonSpecies;
 import com.cobblemon.mod.common.client.gui.PokemonGuiUtilsKt;
+import com.cobblemon.mod.common.client.gui.ProfileTransformType;
 import com.cobblemon.mod.common.client.render.models.blockbench.FloatingState;
 import com.cobblemon.mod.common.entity.PoseType;
 import com.cobblemon.mod.common.pokemon.RenderablePokemon;
@@ -71,7 +72,8 @@ final class PokemonPortrait extends AbstractWidget {
             state.updateAge(ticks);
             PokemonGuiUtilsKt.drawProfilePokemon(pokemon, graphics.pose(),
                     new Quaternionf().rotationXYZ((float) Math.toRadians(13), (float) Math.toRadians(35), 0),
-                    PoseType.PROFILE, state, partialTick, 4.5F, true, false, 1F, 1F, 1F, 1F, 0F, 0F);
+                    PoseType.PROFILE, state, partialTick, 4.5F, ProfileTransformType.PROFILE, false,
+                    1F, 1F, 1F, 1F, 0F, 0F, 13);
         } catch (RuntimeException exception) {
             failed = true;
             LOGGER.warn("Could not render Soul Link portrait for {}", getMessage().getString(), exception);
